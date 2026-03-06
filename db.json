@@ -1,0 +1,39 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "name": "Migration Cloud",
+      "status": "en cours",
+      "priority": "haute",
+      "deadline": "2026-03-20"
+    },
+    {
+      "id": "3",
+      "name": "Audit Sécurité",
+      "status": "en retard",
+      "priority": "haute",
+      "deadline": "2026-02-28"
+    },
+    {
+      "name": "marwa",
+      "status": "archivé",
+      "priority": "moyenne",
+      "deadline": "2026-03-11",
+      "id": "JxPHiLr"
+    },
+    {
+      "name": "Marwa",
+      "deadline": "2026-03-19",
+      "priority": "haute",
+      "status": "archivé",
+      "id": "tDW0FCi"
+    },
+    {
+      "name": "Jesser",
+      "deadline": "2026-03-18",
+      "priority": "basse",
+      "status": "en retard",
+      "id": "V3KyrkT"
+    }
+  ]
+}
